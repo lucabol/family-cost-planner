@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "baseCurrency": "EUR",
   "quoteCurrency": "USD",
-  "rate": 1.0801,
-  "observationDate": "2026-12-04",
-  "retrievedAt": "2026-12-06T13:57:00.897Z",
+  "rate": 1.0704,
+  "observationDate": "2026-12-18",
+  "retrievedAt": "2026-12-20T10:25:12.456Z",
   "sourceName": "Frankfurter — ECB reference rates",
   "sourceUrl": "https://api.frankfurter.dev/v1/latest?base=EUR&symbols=USD",
   "staleAfterDays": 10
